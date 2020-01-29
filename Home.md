@@ -1,5 +1,5 @@
 #Liam's Tech Journal# 
-## # Course Journal ##
+## Course Journal ##
 * [[SEC-335-F19]]
 
 ***
